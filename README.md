@@ -33,4 +33,4 @@ I build backend software with **.NET** and put **LLMs** to work inside it. Since
 
 <img src="assets/footer.svg" alt="Thanks for stopping by. Let's build something: developercarrerai.com, linkedin.com/in/mertagrali" width="100%">
 
-<p align="center"><img src="assets/crew.svg" alt="Claw'd taking a break while four other Claudes keep coding on their laptops" width="70%"><br><sub>Stats are drawn from my own GitHub data and refreshed daily.</sub></p>
+
