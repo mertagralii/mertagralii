@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://developercarrerai.com"><img src="https://img.shields.io/badge/DeveloperCareerAI-141413?style=flat-square&logo=googlechrome&logoColor=D97757" alt="DeveloperCareerAI"></a>
-  <a href="https://www.linkedin.com/in/mertagrali/"><img src="https://img.shields.io/badge/LinkedIn-141413?style=flat-square&logo=linkedin&logoColor=D97757" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/mertagrali/"><img src="https://img.shields.io/badge/LinkedIn-141413?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0Q5Nzc1NyIgZD0iTTMgMWgxOGEyIDIgMCAwIDEgMiAydjE4YTIgMiAwIDAgMS0yIDJIM2EyIDIgMCAwIDEtMi0yVjNhMiAyIDAgMCAxIDItMnptMiA4djEwaDNWOUg1em0xLjUtNUExLjc1IDEuNzUgMCAxIDAgNi41IDcuNSAxLjc1IDEuNzUgMCAwIDAgNi41IDR6TTEwIDl2MTBoM3YtNS4yYzAtMS40LjYtMi4zIDEuOC0yLjNzMS43LjkgMS43IDIuM1YxOWgzdi02YzAtMi44LTEuNC00LjItMy42LTQuMi0xLjQgMC0yLjQuNy0yLjkgMS41VjloLTN6Ii8+PC9zdmc+" alt="LinkedIn"></a>
   <a href="mailto:mmertagrali@gmail.com"><img src="https://img.shields.io/badge/Gmail-141413?style=flat-square&logo=gmail&logoColor=D97757" alt="Gmail"></a>
 </p>
 
